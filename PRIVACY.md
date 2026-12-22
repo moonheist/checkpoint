@@ -4,8 +4,8 @@ Last updated: December 3, 2026
 
 ## Who is responsible
 
-- Controller: Daniseg4 (GitHub)
-- Contact: https://github.com/Daniseg4/checkpoint/issues
+- Controller: moonheist (GitHub)
+- Contact: https://github.com/moonheist/checkpoint/issues
 
 Checkpoint is a free Windows application that automatically backs up your game saves. It is designed to work **entirely on your computer**.
 
@@ -71,7 +71,7 @@ Checkpoint only connects to the internet in these cases, and all of them can be 
 
 All these connections use HTTPS only. No other feature uses the network.
 
-Your full game list is not sent in these connections: everything is requested game by game, by its number or by its name. The only data of yours that travels is that of the achievement connections described above (your keys, your RetroAchievements username and your Steam or Xbox account identifier), only to the corresponding service and only if you have added the key. Only what any HTTP request carries travels: your IP address, the date and time and the application identifier (`User-Agent: Checkpoint/<version> (+https://github.com/Daniseg4/checkpoint)`). The responding service (GitHub, Steam, SteamGridDB, libretro, Nintendo's eShop CDN, PCGamingWiki, RetroAchievements, OpenXBL or Microsoft) may log that data according to its own privacy policy.
+Your full game list is not sent in these connections: everything is requested game by game, by its number or by its name. The only data of yours that travels is that of the achievement connections described above (your keys, your RetroAchievements username and your Steam or Xbox account identifier), only to the corresponding service and only if you have added the key. Only what any HTTP request carries travels: your IP address, the date and time and the application identifier (`User-Agent: Checkpoint/<version> (+https://github.com/moonheist/checkpoint)`). The responding service (GitHub, Steam, SteamGridDB, libretro, Nintendo's eShop CDN, PCGamingWiki, RetroAchievements, OpenXBL or Microsoft) may log that data according to its own privacy policy.
 
 ## Files on your computer that are read without modifying them
 

@@ -17,7 +17,7 @@ Checkpoint finds the games on your PC and backs up their saves by itself, while 
 </p>
 
 <p align="center">
-  <a href="https://github.com/Daniseg4/checkpoint/releases/latest"><strong>⬇️ Download for Windows</strong></a>
+  <a href="https://github.com/moonheist/checkpoint/releases/latest"><strong>⬇️ Download for Windows</strong></a>
   &nbsp;·&nbsp; Free &nbsp;·&nbsp; No account &nbsp;·&nbsp; No telemetry &nbsp;·&nbsp; ~4.5 MB
 </p>
 
@@ -75,7 +75,7 @@ A backup tool should be invisible. Checkpoint is a native Rust core with a light
 
 ## Download
 
-1. Download `Checkpoint_x.y.z_x64-setup.exe` from the [latest release](https://github.com/Daniseg4/checkpoint/releases/latest).
+1. Download `Checkpoint_x.y.z_x64-setup.exe` from the [latest release](https://github.com/moonheist/checkpoint/releases/latest).
 2. Run it. It installs for your user only, no administrator rights needed.
 3. Updates arrive on their own: Checkpoint tells you and only installs when you click "Install and restart". They are signed, and Checkpoint checks the signature before installing.
 
@@ -98,7 +98,7 @@ Checkpoint never touches game files or processes: it only reads their save folde
 Add it by hand in one click from the Library. If Checkpoint doesn't know where it saves, it learns the folder the first time you play.
 
 **Where do I get help or report a bug?**
-In this repository's [Issues](https://github.com/Daniseg4/checkpoint/issues).
+In this repository's [Issues](https://github.com/moonheist/checkpoint/issues).
 
 ## Donations
 

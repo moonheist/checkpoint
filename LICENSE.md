@@ -1,11 +1,11 @@
 # Checkpoint license (freeware)
 
-Copyright © 2026 Daniseg4. All rights reserved.
+Copyright © 2026 moonheist. All rights reserved.
 
 Checkpoint ("the Software") is free of charge. By installing or using it you accept these terms.
 
 1. **Free use.** You may install and use the Software for free, on as many computers as you like, for personal use.
-2. **Redistribution.** You may share the official installer **unmodified** and free of charge, as long as you include this license or a link to it. Please link to the official download page: https://github.com/Daniseg4/checkpoint/releases
+2. **Redistribution.** You may share the official installer **unmodified** and free of charge, as long as you include this license or a link to it. Please link to the official download page: https://github.com/moonheist/checkpoint/releases
 3. **You may not:**
    - sell the Software, charge for it or include it in paid bundles;
    - modify, translate or create derivative works of the Software or its installer;
