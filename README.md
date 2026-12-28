@@ -22,7 +22,7 @@ Checkpoint finds the games on your PC and backs up their saves by itself, while 
 </p>
 
 <p align="center">
-  <img src="screenshots/01-biblioteca.png" alt="Checkpoint Library with Elden Ring, Sekiro, Cyberpunk 2077, God of War, Baldur's Gate 3 and more" width="900">
+  <img src="screenshots/01-library.png" alt="Checkpoint Library with Elden Ring, Sekiro, Cyberpunk 2077, God of War, Baldur's Gate 3 and more" width="900">
 </p>
 
 ---
@@ -64,16 +64,16 @@ A backup tool should be invisible. Checkpoint is a native Rust core with a light
 
 | | |
 |---|---|
-| ![Game page with its versions and achievements](screenshots/02-ficha-logros.png) | ![Achievements tab](screenshots/03-logros.png) |
+| ![Game page with its versions and achievements](screenshots/02-game-page.png) | ![Achievements tab](screenshots/03-achievements.png) |
 | **Game page:** versions, restore and achievements | **Achievements:** recent, rarest and progress for each game |
-| ![Settings](screenshots/04-ajustes.png) | ![TV mode: library](screenshots/05-tv-biblioteca.png) |
+| ![Settings](screenshots/04-settings.png) | ![TV mode: library](screenshots/05-tv-library.png) |
 | **Settings:** backup folder, versions and restore | **TV mode:** your library on the big screen |
-| ![TV mode: game page](screenshots/06-tv-ficha.png) | ![TV mode: Xbox button bar](screenshots/07-tv-boton-xbox.png) |
+| ![TV mode: game page](screenshots/06-tv-game-page.png) | ![TV mode: Xbox button bar](screenshots/07-tv-xbox-button.png) |
 | **TV mode:** page with achievements and backups | **Xbox button:** the bar for your current game |
-| ![TV mode: adjust borders](screenshots/08-tv-ajustar-bordes.png) | ![Space: free up room](screenshots/09-espacio.png) |
-| **Adjust borders** so nothing is cut off on the TV | **Space:** free up room, your save stays |
+| ![TV mode: adjust edges](screenshots/08-tv-adjust-edges.png) | ![Space: free up room](screenshots/09-space.png) |
+| **Adjust edges** so nothing is cut off on the TV | **Space:** free up room, your save stays |
 
-*Screenshots use sample data (Spanish interface). Game art belongs to its owners.*
+*Screenshots use sample data. Game art belongs to its owners.*
 
 ## Download
 
