@@ -18,11 +18,11 @@ Checkpoint finds the games on your PC and backs up their saves by itself, while 
 
 <p align="center">
   <a href="https://github.com/moonheist/checkpoint/releases/latest"><strong>⬇️ Download for Windows</strong></a>
-  &nbsp;·&nbsp; Free &nbsp;·&nbsp; No account &nbsp;·&nbsp; No telemetry &nbsp;·&nbsp; ~4.5 MB
+  &nbsp;·&nbsp; Free &nbsp;·&nbsp; No account &nbsp;·&nbsp; No telemetry &nbsp;·&nbsp; ~5 MB
 </p>
 
 <p align="center">
-  <img src="screenshots/01-biblioteca.png" alt="Checkpoint Library with game covers" width="900">
+  <img src="screenshots/01-biblioteca.png" alt="Checkpoint Library with Elden Ring, Sekiro, Cyberpunk 2077, God of War, Baldur's Gate 3 and more" width="900">
 </p>
 
 ---
@@ -34,16 +34,18 @@ Checkpoint finds the games on your PC and backs up their saves by itself, while 
 - ☁️ **Your cloud, not ours.** Backups go to the folder you pick, for example your OneDrive, Google Drive or Dropbox folder, and that service's own client syncs it. Checkpoint has no servers and keeps nothing outside your PC and that folder.
 - ⏪ **Go back in one click.** Keeps several versions per game (5 by default, up to 50); pin the important ones and restore any of them. Before restoring it always backs up what is there, so you can undo it too.
 - 🔁 **Reinstall and your save comes back.** When you reinstall a game, or move to a new PC, Checkpoint notices and brings back your most recent save (it asks first, or does it automatically if you choose so).
-- 🖼️ **A good-looking Library.** All your games with covers, search, platform filters, favourites and a Play button.
+- 🖼️ **A good-looking Library.** All your games with covers, quick search from anywhere (Ctrl+K), platform filters, favourites and a Play button.
 - ⏱️ **Your playtime, everywhere.** Steam hours, plus the time Checkpoint tracks for ports, emulators and non-store games, which travels with your backups through the cloud folder to your other PC.
 - 🏆 **Achievements.** Official Steam and Xbox lists, and RetroAchievements for your emulated games, with a notification when you unlock one. The keys for each service are yours and optional.
-- 📺 **TV mode.** A console-style interface for the couch: gamepad controls, launches from Apollo and Artemis, the Xbox button opens a bar for your current game (back to game, back up now, achievements, volume, close game), and you can shut down, restart or sleep the PC from the TV. Optionally it lowers the PC resolution while you play and restores it afterwards.
+- 📺 **TV mode.** A console-style interface for the couch: gamepad controls, launches from Apollo and Artemis, the Xbox button opens a bar for your current game (back to game, back up now, achievements, volume, close game), controller battery and vibration, and you can shut down, restart or sleep the PC from the TV. Optionally it lowers the PC resolution while you play and restores it afterwards.
+- 🧹 **Free up space without losing progress.** Remove an installed game when you need room; your save stays safe in its backups.
+- 📅 **Your week and your year.** A recap of what you played, your sessions and your rarest achievement.
 - 🌍 **In Spanish and English.**
 - 🔒 **Private.** No account, no ads, no telemetry. Your keys are stored encrypted on your PC and only go to the service that issued them. Every internet connection is optional and can be turned off. Details in the [privacy policy](PRIVACY.md).
 
 ## ⚡ Built to stay out of your way
 
-A backup tool should be invisible. Checkpoint is a native Rust core with a lightweight Tauri UI, and the installer is only ~4.5 MB.
+A backup tool should be invisible. Checkpoint is a native Rust core with a lightweight Tauri UI, and the installer is only ~5 MB.
 
 | Situation | CPU | RAM |
 |---|---|---|
@@ -68,10 +70,10 @@ A backup tool should be invisible. Checkpoint is a native Rust core with a light
 | **Settings:** backup folder, versions and restore | **TV mode:** your library on the big screen |
 | ![TV mode: game page](screenshots/06-tv-ficha.png) | ![TV mode: Xbox button bar](screenshots/07-tv-boton-xbox.png) |
 | **TV mode:** page with achievements and backups | **Xbox button:** the bar for your current game |
-| ![TV mode: adjust borders](screenshots/08-tv-ajustar-bordes.png) | |
-| **Adjust borders** so nothing is cut off on the TV | |
+| ![TV mode: adjust borders](screenshots/08-tv-ajustar-bordes.png) | ![Space: free up room](screenshots/09-espacio.png) |
+| **Adjust borders** so nothing is cut off on the TV | **Space:** free up room, your save stays |
 
-*Screenshots use sample data (Spanish interface).*
+*Screenshots use sample data (Spanish interface). Game art belongs to its owners.*
 
 ## Download
 
